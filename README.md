@@ -1,6 +1,6 @@
 # Chief of Staff
 
-> A chief of staff for your AI. You delegate. It manages. You only hear back when something genuinely needs you.
+> An orchestration layer for Claude Code. It collects requirements, delegates tasks and checks evidence before reporting completion.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -11,13 +11,11 @@
 
 ---
 
+[Docker setup](#quick-start-docker--recommended) · [Submit a task](#submitting-tasks-3-ways) · [Evaluation suite](#eval-suite--ci) · [API](#api)
+
 ## The problem
 
-Every AI coding tool today assumes **you are the supervisor.**
-
-Claude Code asks questions mid-task. Says "done" when it isn't. Drifts from the goal. Marks checkboxes as evidence. You're not saving time — you're trading writing code for **managing an AI**.
-
-The bottleneck isn't speed. It's the **admin tax** of being the supervisor.
+When an agent reports completion, the next question is what it actually verified. This project tracks the original request, the execution plan and the evidence returned by the worker so that a reviewer can compare the outcome with the brief.
 
 ## What this is
 
